@@ -19,8 +19,29 @@
       "CEO"
     ]
   },
+  "1334195615160205366": {
+    "tag": "aekiai",
+    "roles": [
+      "Management",
+      "Human Resources Manager"
+    ]
+  },
+  "853019212174589982": {
+    "tag": "03irem",
+    "roles": [
+      "Management",
+      "Human Resources Manager"
+    ]
+  },
   "343681271383326720": {
     "tag": "aurma",
+    "roles": [
+      "Event Manager",
+      "Management"
+    ]
+  },
+  "392444887233986560": {
+    "tag": "zackhere_",
     "roles": [
       "Event Manager",
       "Management"
@@ -77,6 +98,14 @@
       "Human Resources"
     ]
   },
+  "502535459390357517": {
+    "tag": "galandt",
+    "roles": [
+      "Staff",
+      "Event Team",
+      "Human Resources"
+    ]
+  },
   "824094744694226954": {
     "tag": "missbliss98x",
     "roles": [
@@ -105,6 +134,13 @@
       "Staff",
       "Addon Team",
       "Save Edit Team"
+    ]
+  },
+  "363505818215120898": {
+    "tag": "ojv5",
+    "roles": [
+      "Staff",
+      "Addon Team"
     ]
   }
 }
