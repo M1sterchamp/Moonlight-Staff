@@ -1,111 +1,4 @@
 {
-  "291354776044830720": {
-    "tag": "_ashleyyy_",
-    "roles": [
-      "Founder",
-      "Web Developer",
-      "Leadership"
-    ]
-  },
-  "1031144600187973642": {
-    "tag": "misterchamp",
-    "roles": [
-      "Co-Founder"
-    ]
-  },
-  "787293574294536193": {
-    "tag": "rossco00",
-    "roles": [
-      "CEO"
-    ]
-  },
-  "1334195615160205366": {
-    "tag": "aekiai",
-    "roles": [
-      "Management",
-      "Human Resources Manager"
-    ]
-  },
-  "853019212174589982": {
-    "tag": "03irem",
-    "roles": [
-      "Management",
-      "Human Resources Manager"
-    ]
-  },
-  "343681271383326720": {
-    "tag": "aurma",
-    "roles": [
-      "Event Manager",
-      "Management"
-    ]
-  },
-  "392444887233986560": {
-    "tag": "zackhere_",
-    "roles": [
-      "Event Manager",
-      "Management"
-    ]
-  },
-  "600192768270139413": {
-    "tag": "nouruton",
-    "roles": [
-      "Community Manager",
-      "Staff",
-      "Media Team",
-      "Event Team",
-      "Management"
-    ]
-  },
-  "458756998603735042": {
-    "tag": "02q.",
-    "roles": [
-      "Addon Team",
-      "Graphic Design Manager",
-      "Media Manager",
-      "Management"
-    ]
-  },
-  "729316403991150662": {
-    "tag": "shufflie",
-    "roles": [
-      "Media Manager",
-      "Management"
-    ]
-  },
-  "804114837910847528": {
-    "tag": "not_ze_one",
-    "roles": [
-      "Media Team",
-      "Addon Manager",
-      "Management"
-    ]
-  },
-  "498107193309265960": {
-    "tag": "theflynner",
-    "roles": [
-      "Staff",
-      "Event Assistant",
-      "Human Resources",
-      "Event Team"
-    ]
-  },
-  "1452062012577419437": {
-    "tag": "nailz_93",
-    "roles": [
-      "Staff",
-      "Community Moderator",
-      "Human Resources"
-    ]
-  },
-  "502535459390357517": {
-    "tag": "galandt",
-    "roles": [
-      "Staff",
-      "Event Team",
-      "Human Resources"
-    ]
-  },
   "824094744694226954": {
     "tag": "missbliss98x",
     "roles": [
@@ -114,52 +7,12 @@
       "Community Moderator"
     ]
   },
-  "663052337698439179": {
-    "tag": "mamiisd",
-    "roles": [
-      "Graphics Design"
-    ]
-  },
-  "423002528184139790": {
-    "tag": "pootis01",
-    "roles": [
-      "Staff",
-      "Media Team"
-    ]
-  },
-  "261431342875541505": {
-    "tag": "wufee",
-    "roles": [
-      "Staff",
-      "Media Team"
-    ]
-  },
-  "426843220526497792": {
-    "tag": "itzniohe",
-    "roles": [
-      "Media Team"
-    ]
-  },
-  "1547769365175214114": {
-    "tag": "cardigaso_btrr",
-    "roles": [
-      "Staff",
-      "Media Team"
-    ]
-  },
   "202757403278704640": {
     "tag": "vintageuk",
     "roles": [
       "Staff",
       "Addon Team",
       "Save Edit Team"
-    ]
-  },
-  "363505818215120898": {
-    "tag": "ojv5",
-    "roles": [
-      "Staff",
-      "Addon Team"
     ]
   }
 }
