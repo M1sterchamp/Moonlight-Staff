@@ -57,18 +57,18 @@
       "Management"
     ]
   },
-  "729316403991150662": {
-    "tag": "shufflie",
-    "roles": [
-      "Media Manager",
-      "Management"
-    ]
-  },
   "458756998603735042": {
     "tag": "02q.",
     "roles": [
       "Addon Team",
       "Graphic Design Manager",
+      "Media Manager",
+      "Management"
+    ]
+  },
+  "729316403991150662": {
+    "tag": "shufflie",
+    "roles": [
       "Media Manager",
       "Management"
     ]
@@ -114,6 +114,19 @@
       "Community Moderator"
     ]
   },
+  "663052337698439179": {
+    "tag": "mamiisd",
+    "roles": [
+      "Graphics Design"
+    ]
+  },
+  "423002528184139790": {
+    "tag": "pootis01",
+    "roles": [
+      "Staff",
+      "Media Team"
+    ]
+  },
   "261431342875541505": {
     "tag": "wufee",
     "roles": [
@@ -121,8 +134,14 @@
       "Media Team"
     ]
   },
-  "423002528184139790": {
-    "tag": "pootis01",
+  "426843220526497792": {
+    "tag": "itzniohe",
+    "roles": [
+      "Media Team"
+    ]
+  },
+  "1547769365175214114": {
+    "tag": "cardigaso_btrr",
     "roles": [
       "Staff",
       "Media Team"
